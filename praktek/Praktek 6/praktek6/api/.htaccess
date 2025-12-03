@@ -1,0 +1,11 @@
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteBase /inventaris_api/
+    
+    # Prevent direct access to files
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteCond %{REQUEST_FILENAME} !-d
+</IfModule>
+
+# Allow direct access to PHP files
+# Jika ingin routing yang lebih cantik, modifikasi sesuai kebutuhan
